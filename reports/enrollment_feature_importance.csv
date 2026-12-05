@@ -1,0 +1,22 @@
+Feature,Importance
+num__Month_Number,0.36616027461897444
+num__CourseRating,0.18917488150515568
+cat__CourseCategory_Data Science,0.1158754071431394
+cat__CourseCategory_Marketing,0.08335580240315087
+num__CoursePrice,0.06836657108902155
+cat__CourseCategory_Artificial Intelligence,0.05399607537785217
+num__CourseDuration,0.038295453730736666
+cat__CourseLevel_Advanced,0.021079700301873335
+cat__CourseCategory_Finance,0.016257664118753363
+cat__CourseCategory_Design,0.015405027064326515
+cat__CourseLevel_Intermediate,0.014378812387585723
+cat__CourseCategory_Machine Learning,0.005265808162134444
+cat__CourseCategory_Digital Marketing,0.004015583582772388
+cat__CourseLevel_Beginner,0.003381467311869244
+cat__CourseCategory_Programming,0.0023017890926091966
+cat__CourseCategory_Project Management,0.0013595273355785772
+cat__CourseType_Free,0.0013301547744665918
+cat__CourseCategory_Business,0.0
+cat__CourseCategory_Cybersecurity,0.0
+cat__CourseCategory_Web Development,0.0
+cat__CourseType_Paid,0.0
